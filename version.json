@@ -1,5 +1,5 @@
 {
-  "version": "1.5.0",
-  "url": "https://flightsim.to/addon/119877/flarescore-landing-hud-automatic-landing-rate-touchdown-analyze",
-  "notes": "Compact pop-up, customizable report, every touchdown shown"
+    "version":  "1.6.0",
+    "url":  "https://flightsim.to/addon/119877/flarescore-landing-hud-automatic-landing-rate-touchdown-analyze",
+    "notes":  "Title bar buttons, realistic runway diagram, bug fixes"
 }
