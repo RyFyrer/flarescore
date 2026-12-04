@@ -3,7 +3,7 @@
 **Know exactly how good your landing was.**
 FlareScore is a free in-game landing analyzer for **Microsoft Flight Simulator 2024**. It detects every landing in the background and pops up a clean report in the toolbar right after touchdown.
 
-Created by **RyFyer** | Version **1.5.0**
+Created by **RyFyer** | Version **1.6.0**
 
 **Download:** [FlareScore on flightsim.to](https://flightsim.to/addon/119877/flarescore-landing-hud-automatic-landing-rate-touchdown-analyze)
 
@@ -19,13 +19,15 @@ Created by **RyFyer** | Version **1.5.0**
 - Landing rate with a rating from BUTTER! to VERY HARD
 - G-force, IAS, groundspeed, pitch and bank
 - Headwind and crosswind components
-- Distance from threshold, centerline deviation and touchdown zone check
-- Runway diagram with approach track and touchdown point
+- Distance from threshold and centerline deviation
+- Realistic runway diagram with ICAO markings, approach track and touchdown point
+- Real touchdown zone check (first 900 m or first third of the runway)
 - Automatic aircraft, airport and runway recognition
 - Bounce and touch-and-go detection
 - Logbook with up to 200 landings and your best landings (at most one entry every 20 minutes)
 - Resizable window: drag an edge or a bottom corner, everything scales with it
-- Settings for units, auto-open, auto-collapse and touchdown zone length
+- Own minimize and close buttons in the title bar
+- Settings for units, auto-open and auto-collapse
 - In-game notification when a new version is available
 
 ## Installation
