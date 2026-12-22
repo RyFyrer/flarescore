@@ -3,7 +3,7 @@
 **Know exactly how good your landing was.**
 FlareScore is a free in-game landing analyzer for **Microsoft Flight Simulator 2024**. It detects every landing in the background and pops up a clean report in the toolbar right after touchdown.
 
-Created by **RyFyer** | Version **1.6.0**
+Created by **RyFyer** | Version **1.6.5**
 
 **Download:** [FlareScore on flightsim.to](https://flightsim.to/addon/119877/flarescore-landing-hud-automatic-landing-rate-touchdown-analyze)
 
@@ -68,6 +68,7 @@ FlareScore has no account, no tracking and no telemetry. Your landings stay on y
 
 - **No icon in the toolbar:** Check the folder structure above and restart the simulator.
 - **No pop-up after landing:** Check that *Pop up on landing* is enabled under Settings and that the flight lasted at least a few seconds above 30 ft.
+- **Pop-up opens in the wrong place:** Move the FlareScore window to where you want it, then resize it a little. MSFS then remembers the place.
 - **Pop-up closes too early or too late:** Change *Show result for* under Settings. 0 keeps it open.
 - **EFB not available in your aircraft:** Open the FlareScore window once and keep it open or minimized. It then detects landings itself.
 - **Runway shows as unknown:** The landing is still saved. This can happen on unusual or custom airports.
