@@ -1,5 +1,23 @@
 # Changelog
 
+## 1.6.5
+
+Accuracy update: a reworked landing rate, more reliable replays and better performance.
+
+**New**
+- The landing is measured every frame from 200 ft above ground until touchdown, using the true height above the ground instead of air pressure
+- Every landing compares three independent measurements: the touchdown velocity, the vertical velocity and the flown path
+- Settings: new tip on how to choose the pop-up position. Move the FlareScore window to where you want it, then resize it a little
+
+**Improved**
+- More accurate and more consistent landing rate
+- Landing rate in external replay tools now comes from the flown path, because the simulator values can be wrong there
+- Better performance: far fewer simulator reads in cruise and on the ground, and less work in the toolbar window
+
+**Fixed**
+- The landing rate could be too high when the touchdown value of the simulator arrived late
+- Jumping to another position in a replay is no longer counted as a landing
+
 ## 1.6.0
 
 Window and runway update: working title bar buttons, a realistic runway diagram and several fixes.
